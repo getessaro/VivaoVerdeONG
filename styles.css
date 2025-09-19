@@ -1,0 +1,132 @@
+/* Corpo do site com imagem de fundo*/
+body { 
+    background-image: url('img/ong7.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #f5f5dc; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    color: #333333; 
+} 
+/* Estilo para o cabeçalho principal com degradê*/
+header {
+    background-image: linear-gradient(to right, #2F4F4F, #2e7d32); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.748);
+    color: #ffffff; 
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+header h1 { 
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin: 0;
+}
+/* Estilo para o subtítulo do cabeçalho*/
+header h2 {
+    margin:0;
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+/* Medidas para o cabeçalho*/
+main {
+    flex: 1;
+    width: 90%;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+/* Estilo para a seçaõo "intro"*/
+.intro {
+    background-color: rgba(47, 79, 79, 0.9); 
+    color:white;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.748);
+}
+/* Estilo para a seção "detalhes"*/
+.detalhes { 
+    background-color: rgba(255, 255, 255, 0.294); 
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.748);
+}
+/* Estilo para seçaõ "cta" e botão de chamada para ação*/
+.cta {
+    background-color: rgba(46, 125, 50, 0.9); 
+    color: rgb(235, 232, 232);
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 2rem;
+}
+/* Estilo para o botão de chamada para ação*/
+.cta-button { 
+    display: inline-block;
+    background-color: #4CAF50; 
+    color: #ffffff; 
+    padding: 0.75rem 1.5rem;
+    text-align: center;
+    border-radius: 5px;
+    margin: 0.5rem;
+    text-decoration: none; 
+    font-weight: bold;
+}
+/* Estilo para links no botão de chamada para ação*/
+.intro-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.748);
+}
+/* Estilo para títulos e listas*/
+h3 {
+    color:#333333;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 0;
+} 
+/* Estilo para listas não ordenadas e itens da lista*/
+ul { 
+    list-style: none; 
+    padding: 0;
+}
+/* Estilo para itens da lista*/
+ul li {
+    background-color: rgba(104, 240, 174, 0.413); 
+    color: #000000;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5); 
+    line-height: 1.5;
+}
+/* Estilo para links dentro dos itens da lista*/
+ul li a {
+    color: #fb0000; 
+    font-weight: bold;
+}
+/* Estilo para o rodapé*/
+footer { 
+    background-color: #2F4F4F; 
+    color: #f4f2f2;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+@media all and (max-width: 600px) {
+    body {
+        font-size: 1.1rem;
+    }
+}
